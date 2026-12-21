@@ -39,6 +39,7 @@ pub mod forms;
 pub mod frame;
 pub mod hash;
 pub mod helix;
+pub mod helix_mesh;
 pub mod interval;
 pub mod lean_geom;
 pub mod loop_close;
